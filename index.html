@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MC</title>
+
+    <link rel="icon" type="image/png" href="./assets/img/ThiccCraft.png">
+
+    <link rel="stylesheet" href="./assets/css/index.css" />
+
+    <meta property="og:url" content="https://mc.sopaws.com">
+    <meta property="og:site_name" content="mc.sopaws.com">
+    <meta property="og:title" content="MC">
+    <meta property="og:description" content="A Minceraft server">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1920">
+    <meta property="og:image:height" content="1080">
+    <meta property="og:image" content="https://mc.sopaws.com/assets/img/banner.jpg">
+    <meta property="og:image:type" content="image/jpg">
+
+    <meta property="twitter:site" content="mc.sopaws.com">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="MC">
+    <meta property="twitter:description" content="A Minceraft server">
+    <meta property="twitter:image:src" content="https://mc.sopaws.com/assets/img/banner.jpg">
+    <meta property="twitter:image:width" content="1920">
+    <meta property="twitter:image:height" content="1080">
+    <meta name='theme-color' content='#25c555'>
+ 
+    <script>
+        window.addEventListener("DOMContentLoaded", (e) => {
+            // Original JavaScript code by Chirp Internet: www.chirpinternet.eu
+            // Please acknowledge use of this code by including this header.
+            document.querySelectorAll(".fading-slideshow").forEach((slideshow) => {
+                slideshow.querySelectorAll(":scope > li").forEach((slide) => {
+                    slide.style.display = "flex";
+                    let currentHeight = slide.offsetHeight;
+                    let currentWidth = slide.offsetWidth;
+                    slide.style.display = "";
+
+                    slide.style.width = slide.style.height = "100%";
+
+                    slide.addEventListener("animationend", (e) => {
+                        slideshow.appendChild(slide);
+                    });
+                });
+            });
+        });
+    </script>
+
+    <script src="./assets/js/index.js"></script>
+
+</head>
+
+<body>
+
+    <nav class="navbar dirtBg-light">
+        <div class="content">
+            <a class="logo" href="/">
+                <img src="./assets/img/ThiccCraft.png" height="32px">
+		<h1 class="title">MC</h1>
+            </a>
+            <span class="flex-grow"></span>
+            <span id="playercount"></span>
+            <span class="ping" id="ping" title="Pinging..."></span>
+        </div>
+    </nav>
+    <main class="fullPage dirtBg-dark">
+        <ul class="fading-slideshow hero overlay">
+            <!-- <div class="content">
+                <h3>a new era.</h3>
+            </div> -->
+            <li><img src="./assets/img/screenshots/img1.webp" width="100%"></li>
+            <li><img src="./assets/img/screenshots/img2.webp" width="100%"></li>
+            <li><img src="./assets/img/screenshots/img3.webp" width="100%"></li>
+            <li><img src="./assets/img/screenshots/img4.webp" width="100%"></li>
+        </ul>
+
+        <article class="container" style="margin-top: 1rem;">
+            <h2>Links</h2>
+            <a class="worldCard" href="https://mc-map.sopaws.com">
+                <img class="worldImg" src="./assets/img/map.webp">
+                <span class="content">
+                    <h1 class="title">Online map</h1>
+                    <div>
+                        Map for the server
+                    </div>
+                </span>
+            </a>
+            <a class="worldCard" href="https://mc-archives.sopaws.com/maps/">
+                <img class="worldImg" src="./assets/img/archive.webp">
+                <span class="content">
+                    <h1 class="title">MC Archives</h1>
+                    <div>
+                        Coming soon
+                    </div>
+                </span>
+            </a>
+        </article>
+    </main>
+
+</body>
+
+</html>
